@@ -1,0 +1,1 @@
+int count_parts(int a, int b);
